@@ -1,16 +1,36 @@
-## Hi there 👋
+ Hi, I'm Prachi 👋
 
-<!--
-**prachi-sharma-builds/prachi-sharma-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an MCA student learning Python and building practical projects to strengthen my programming and problem-solving skills.
 
-Here are some ideas to get you started:
+## What I am currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building Python mini projects
+- Learning Object-Oriented Programming and file handling
+- Improving my GitHub portfolio
+- Exploring AI, automation, and AI product building
+
+## Projects I Have Built
+
+- AI Study Buddy
+- Train Ticket Booking System
+- Employee Salary Analyzer
+- Student Marks Recorder
+- Expense Tracker
+- Countdown Timer
+
+## Skills I Am Building
+
+- Python
+- Object-Oriented Programming
+- File Handling
+- Problem Solving
+- HTML, CSS, and JavaScript
+- GitHub
+
+## My Goal
+
+I want to become an AI product builder who creates useful digital tools, shares what she learns, and eventually builds products that solve real problems.
+
+## Connect With Me
+
+https://www.linkedin.com/in/prachi-sharma-29a7533b9/
